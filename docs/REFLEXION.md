@@ -3,7 +3,7 @@
 | Essai | Modèle | F1 validation croisée | Précision | Rappel | F1 test |
 |---|---|---|---|---|---|
 | 1 | Régression logistique | 0,235 | 0,142 | 0,824 | 0,242 |
-| 2 | Random Forest | | | | |
+| 2 | Random Forest         | 0,632 | 0,546 | 0,779 | 0,642 |
 
 ## Pourquoi l'accuracy ne suffit pas
 
@@ -15,8 +15,8 @@ Notre essai 1 en trouve 56 sur 68.
 
 ## Panne ratée ou fausse alerte : laquelle coûte le plus cher ?
 
-À compléter après l'essai 2.
+une panne ratée arrête la machine, une fausse alerte demande seulement un contrôle.
 
 ## Modèle retenu et raison
 
-À compléter après l'essai 2.
+l'essai 2 rate 15 pannes au lieu de 12, mais il donne 44 fausses alertes au lieu de 339.
