@@ -7,6 +7,7 @@ from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_sc
 from sklearn.model_selection import cross_val_score, train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from sklearn.ensemble import RandomForestClassifier
 
 # ===== 1. Donnees : meme decoupage que dans le notebook =====
 NUM = ["temp_air", "temp_process", "vitesse", "couple", "usure"]
@@ -59,4 +60,7 @@ mlflow.set_experiment("panne-machine")
 params = {"class_weight": "balanced", "max_iter": 1000}
 lancer_essai("essai-1", LogisticRegression(**params), params)
 
-# Essai 2 : a ajouter ici par le binome (Random Forest)
+# Essai 2 : Random Forest
+params = {"n_estimators": 200, "max_depth": 12, "min_samples_leaf": 2,
+          "class_weight": "balanced", "random_state": 42}
+lancer_essai("essai-2", RandomForestClassifier(**params), params)
