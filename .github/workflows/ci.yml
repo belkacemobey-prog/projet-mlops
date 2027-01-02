@@ -77,4 +77,4 @@ jobs:
         if: github.ref == 'refs/heads/develop'
         run: |
           docker push $IMAGE:latest
-          docker push $IMAGE:${{ github.sha }}
+          docker push $IMAGE:${{ github.sha }}  
