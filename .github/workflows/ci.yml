@@ -3,7 +3,7 @@ name: CI panne machine
 # Quand lancer la CI
 on:
   push:
-    branches: ["develop", "ci-cd", "projet-*"]
+    branches: ["develop", "ci-cd","jenkins", "projet-*"]
   pull_request:
     branches: ["develop"]
 
